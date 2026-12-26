@@ -35,3 +35,9 @@ A local data agent built with LangGraph, Ollama, PostgreSQL and Streamlit. A rou
   2. `uv run streamlit run ui/app.py`
 - API docs: `http://localhost:8000/docs` (no login, keep it local)
 - Command line: set the question in `main.py`, then `uv run main.py`
+
+
+## Screenshots
+
+![Chat](screenshots/chat.png)
+![Tables](screenshots/tables.png)
