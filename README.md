@@ -35,10 +35,3 @@ A local data agent built with LangGraph, Ollama, PostgreSQL and Streamlit. A rou
   2. `uv run streamlit run ui/app.py`
 - API docs: `http://localhost:8000/docs` (no login, keep it local)
 - Command line: set the question in `main.py`, then `uv run main.py`
-
-## Limitations
-
-- Generated pandas code runs without a sandbox, so use it only on your own machine.
-- API extraction needs a `results` key in the response.
-- No chat memory between questions.
-- Answers can be wrong, so verify important results.
